@@ -374,7 +374,6 @@ outputs:
         - python ${{ python_min }}.*
       run:
         - ${{ dagster }}
-        - gitpython
         - jinja2
         - networkx
         - orjson
@@ -383,7 +382,7 @@ outputs:
         - python-dateutil
         - requests
         - rich
-        - sqlglot-rs
+        - sqlglotc >=29
         - typer >=0.9.0
     tests:
       - package_contents:
@@ -1858,7 +1857,7 @@ outputs:
         - python ${{ python_min }}.*
       run:
         - ${{ dagster }}
-        - paramiko
+        - paramiko >=2.12
         - python >=${{ python_min }}
         - sshtunnel
     tests:
